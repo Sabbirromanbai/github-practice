@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GasHisab</string>
+    <string name="title_activity_main">GasHisab</string>
+    <string name="package_name">com.gashisab.app</string>
+    <string name="custom_url_scheme">com.gashisab.app</string>
+</resources>
